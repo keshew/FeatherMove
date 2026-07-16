@@ -1,17 +1,14 @@
-//
-//  FeatherMoveApp.swift
-//  FeatherMove
-//
-//  Created by Антон on 28/5/26.
-//
-
 import SwiftUI
 
 @main
 struct FeatherMoveApp: App {
+    @StateObject private var appViewModel = AppViewModel()
+
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environmentObject(appViewModel)
+                .preferredColorScheme(appViewModel.preferredColorScheme)
         }
     }
 }

@@ -7,18 +7,85 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		3AC4A13A2FC87A73003F2BE2 /* FeatherMoveApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4A1392FC87A73003F2BE2 /* FeatherMoveApp.swift */; };
-		3AC4A13C2FC87A73003F2BE2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4A13B2FC87A73003F2BE2 /* ContentView.swift */; };
+		06505BF3567D4F74938C3A9F /* ExpenseViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6EE8E7E29554B7895F407A7 /* ExpenseViewModel.swift */; };
+		18CD7660933C4D5BA2F2C026 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B27A5E4F077B4E129B4B40B4 /* DashboardView.swift */; };
+		26101477E57B476BA4F677DC /* TaskAlertViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48594E4AE38C4CDBA4F72068 /* TaskAlertViewModel.swift */; };
+		272F6EB6B8B941DFB2FFB28C /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 766982B5A34C4F37A0C82216 /* AppTheme.swift */; };
+		359720275640466B964A0877 /* AlertsRecommendationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79A21D3F25BF469EBA33131F /* AlertsRecommendationsView.swift */; };
 		3AC4A13E2FC87A75003F2BE2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3AC4A13D2FC87A75003F2BE2 /* Assets.xcassets */; };
 		3AC4A1412FC87A75003F2BE2 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3AC4A1402FC87A75003F2BE2 /* Preview Assets.xcassets */; };
+		3EAF4350BAAA4393B7D49D66 /* TransportViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCCB8BA71B234F3DADA00BEA /* TransportViewModel.swift */; };
+		40B3C252642744A98A1DD19C /* ContainersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7452C19AD0F849C7A7EE493E /* ContainersView.swift */; };
+		50CC683B881A43C2BCC7C31B /* ExpensesHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0DFCD423E91428C80A6845D /* ExpensesHistoryView.swift */; };
+		69AB5B9001C24752A079370F /* BirdGroupsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74FFBE30215E45FB85ED6032 /* BirdGroupsView.swift */; };
+		72D50137BD334B528284C87C /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCE81F62C6F8448A8B61020D /* MainTabView.swift */; };
+		73FABDA6ACDF4AB7983FAE7C /* TasksCalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1524EC6A04C448FAC48022D /* TasksCalendarView.swift */; };
+		8608A4A43009704C007264D7 /* FeatherMoveApp.swift in Frameworks */ = {isa = PBXBuildFile; fileRef = 42164D2A8DCF4EE48D919064 /* FeatherMoveApp.swift */; };
+		8608A4A53009704C007264D7 /* ContentView.swift in Frameworks */ = {isa = PBXBuildFile; fileRef = D0FABA27F8BA477FA38E964C /* ContentView.swift */; };
+		8608A4A63009704C007264D7 /* AppTheme.swift in Frameworks */ = {isa = PBXBuildFile; fileRef = 766982B5A34C4F37A0C82216 /* AppTheme.swift */; };
+		8608A4A73009704C007264D7 /* Models.swift in Frameworks */ = {isa = PBXBuildFile; fileRef = 18EA27192C3C4F45AF59D7BC /* Models.swift */; };
+		8608A4A83009704C007264D7 /* AppViewModel.swift in Frameworks */ = {isa = PBXBuildFile; fileRef = 2F29EED7ADE54D5093C66CE2 /* AppViewModel.swift */; };
+		8608A4A93009704C007264D7 /* BirdGroupViewModel.swift in Frameworks */ = {isa = PBXBuildFile; fileRef = E3CEB59D88DB4A3ABF36A6B8 /* BirdGroupViewModel.swift */; };
+		8608A4AA3009704C007264D7 /* TransportViewModel.swift in Frameworks */ = {isa = PBXBuildFile; fileRef = FCCB8BA71B234F3DADA00BEA /* TransportViewModel.swift */; };
+		8608A4AB3009704C007264D7 /* TaskAlertViewModel.swift in Frameworks */ = {isa = PBXBuildFile; fileRef = 48594E4AE38C4CDBA4F72068 /* TaskAlertViewModel.swift */; };
+		8608A4AC3009704C007264D7 /* ExpenseViewModel.swift in Frameworks */ = {isa = PBXBuildFile; fileRef = A6EE8E7E29554B7895F407A7 /* ExpenseViewModel.swift */; };
+		8608A4AD3009704C007264D7 /* LaunchView.swift in Frameworks */ = {isa = PBXBuildFile; fileRef = 8F434EAB55F64384BBD797AC /* LaunchView.swift */; };
+		8608A4AE3009704C007264D7 /* OnboardingView.swift in Frameworks */ = {isa = PBXBuildFile; fileRef = 4E212279D0E240D6875DD36B /* OnboardingView.swift */; };
+		8608A4AF3009704C007264D7 /* MainTabView.swift in Frameworks */ = {isa = PBXBuildFile; fileRef = CCE81F62C6F8448A8B61020D /* MainTabView.swift */; };
+		8608A4B03009704C007264D7 /* DashboardView.swift in Frameworks */ = {isa = PBXBuildFile; fileRef = B27A5E4F077B4E129B4B40B4 /* DashboardView.swift */; };
+		8608A4B13009704C007264D7 /* BirdGroupsView.swift in Frameworks */ = {isa = PBXBuildFile; fileRef = 74FFBE30215E45FB85ED6032 /* BirdGroupsView.swift */; };
+		8608A4B23009704C007264D7 /* ContainersView.swift in Frameworks */ = {isa = PBXBuildFile; fileRef = 7452C19AD0F849C7A7EE493E /* ContainersView.swift */; };
+		8608A4B33009704C007264D7 /* LoadRouteView.swift in Frameworks */ = {isa = PBXBuildFile; fileRef = 9EA3D0FB3E43446B8D1B19CC /* LoadRouteView.swift */; };
+		8608A4B43009704C007264D7 /* TransportPlansView.swift in Frameworks */ = {isa = PBXBuildFile; fileRef = B040F96045F04C35804B1E1C /* TransportPlansView.swift */; };
+		8608A4B53009704C007264D7 /* TasksCalendarView.swift in Frameworks */ = {isa = PBXBuildFile; fileRef = E1524EC6A04C448FAC48022D /* TasksCalendarView.swift */; };
+		8608A4B63009704C007264D7 /* AlertsRecommendationsView.swift in Frameworks */ = {isa = PBXBuildFile; fileRef = 79A21D3F25BF469EBA33131F /* AlertsRecommendationsView.swift */; };
+		8608A4B73009704C007264D7 /* RecordsNotesView.swift in Frameworks */ = {isa = PBXBuildFile; fileRef = E32081F827754C51829BF195 /* RecordsNotesView.swift */; };
+		8608A4B83009704C007264D7 /* ReportsView.swift in Frameworks */ = {isa = PBXBuildFile; fileRef = F31FAF132E7A4754A4D034C1 /* ReportsView.swift */; };
+		8608A4B93009704C007264D7 /* ExpensesHistoryView.swift in Frameworks */ = {isa = PBXBuildFile; fileRef = A0DFCD423E91428C80A6845D /* ExpensesHistoryView.swift */; };
+		8608A4BA3009704C007264D7 /* SettingsNotificationsView.swift in Frameworks */ = {isa = PBXBuildFile; fileRef = CC5D73E209784DB28DA0A0B2 /* SettingsNotificationsView.swift */; };
+		9070468E36834732B804DBDC /* LoadRouteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EA3D0FB3E43446B8D1B19CC /* LoadRouteView.swift */; };
+		938A4819761246458CC690C4 /* BirdGroupViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3CEB59D88DB4A3ABF36A6B8 /* BirdGroupViewModel.swift */; };
+		980A4BBFC45A4FA98C597F36 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E212279D0E240D6875DD36B /* OnboardingView.swift */; };
+		A30BBAA03C004D4FAED5CE7A /* TransportPlansView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B040F96045F04C35804B1E1C /* TransportPlansView.swift */; };
+		A606D53BE61142C98656B519 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18EA27192C3C4F45AF59D7BC /* Models.swift */; };
+		AFA48748776842249FC8E646 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0FABA27F8BA477FA38E964C /* ContentView.swift */; };
+		D0DCAD49CB3247BDA077A1BF /* ReportsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F31FAF132E7A4754A4D034C1 /* ReportsView.swift */; };
+		DE074C17F09540EFA552DBE0 /* LaunchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F434EAB55F64384BBD797AC /* LaunchView.swift */; };
+		E1040DBD0E0C480A9321B47F /* RecordsNotesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E32081F827754C51829BF195 /* RecordsNotesView.swift */; };
+		F365EEC12B91411FBA342704 /* FeatherMoveApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42164D2A8DCF4EE48D919064 /* FeatherMoveApp.swift */; };
+		F90E26FA6B6441DFB9EFB2DF /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F29EED7ADE54D5093C66CE2 /* AppViewModel.swift */; };
+		FB9DC8F6E5D944D7B4A3C751 /* SettingsNotificationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC5D73E209784DB28DA0A0B2 /* SettingsNotificationsView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		18EA27192C3C4F45AF59D7BC /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		2F29EED7ADE54D5093C66CE2 /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
 		3AC4A1362FC87A73003F2BE2 /* FeatherMove.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FeatherMove.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		3AC4A1392FC87A73003F2BE2 /* FeatherMoveApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatherMoveApp.swift; sourceTree = "<group>"; };
-		3AC4A13B2FC87A73003F2BE2 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		3AC4A13D2FC87A75003F2BE2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		3AC4A1402FC87A75003F2BE2 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		3AC4A1472FC87A8C003F2BE2 /* FeatherMove.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FeatherMove.entitlements; sourceTree = "<group>"; };
+		3AC4A1482FC87A94003F2BE2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		42164D2A8DCF4EE48D919064 /* FeatherMoveApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatherMoveApp.swift; sourceTree = "<group>"; };
+		48594E4AE38C4CDBA4F72068 /* TaskAlertViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskAlertViewModel.swift; sourceTree = "<group>"; };
+		4E212279D0E240D6875DD36B /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		7452C19AD0F849C7A7EE493E /* ContainersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContainersView.swift; sourceTree = "<group>"; };
+		74FFBE30215E45FB85ED6032 /* BirdGroupsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BirdGroupsView.swift; sourceTree = "<group>"; };
+		766982B5A34C4F37A0C82216 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		79A21D3F25BF469EBA33131F /* AlertsRecommendationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertsRecommendationsView.swift; sourceTree = "<group>"; };
+		8F434EAB55F64384BBD797AC /* LaunchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchView.swift; sourceTree = "<group>"; };
+		9EA3D0FB3E43446B8D1B19CC /* LoadRouteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadRouteView.swift; sourceTree = "<group>"; };
+		A0DFCD423E91428C80A6845D /* ExpensesHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpensesHistoryView.swift; sourceTree = "<group>"; };
+		A6EE8E7E29554B7895F407A7 /* ExpenseViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseViewModel.swift; sourceTree = "<group>"; };
+		B040F96045F04C35804B1E1C /* TransportPlansView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransportPlansView.swift; sourceTree = "<group>"; };
+		B27A5E4F077B4E129B4B40B4 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		CC5D73E209784DB28DA0A0B2 /* SettingsNotificationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsNotificationsView.swift; sourceTree = "<group>"; };
+		CCE81F62C6F8448A8B61020D /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		D0FABA27F8BA477FA38E964C /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E1524EC6A04C448FAC48022D /* TasksCalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasksCalendarView.swift; sourceTree = "<group>"; };
+		E32081F827754C51829BF195 /* RecordsNotesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordsNotesView.swift; sourceTree = "<group>"; };
+		E3CEB59D88DB4A3ABF36A6B8 /* BirdGroupViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BirdGroupViewModel.swift; sourceTree = "<group>"; };
+		F31FAF132E7A4754A4D034C1 /* ReportsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportsView.swift; sourceTree = "<group>"; };
+		FCCB8BA71B234F3DADA00BEA /* TransportViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransportViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -26,6 +93,29 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8608A4A43009704C007264D7 /* FeatherMoveApp.swift in Frameworks */,
+				8608A4A53009704C007264D7 /* ContentView.swift in Frameworks */,
+				8608A4A63009704C007264D7 /* AppTheme.swift in Frameworks */,
+				8608A4A73009704C007264D7 /* Models.swift in Frameworks */,
+				8608A4A83009704C007264D7 /* AppViewModel.swift in Frameworks */,
+				8608A4A93009704C007264D7 /* BirdGroupViewModel.swift in Frameworks */,
+				8608A4AA3009704C007264D7 /* TransportViewModel.swift in Frameworks */,
+				8608A4AB3009704C007264D7 /* TaskAlertViewModel.swift in Frameworks */,
+				8608A4AC3009704C007264D7 /* ExpenseViewModel.swift in Frameworks */,
+				8608A4AD3009704C007264D7 /* LaunchView.swift in Frameworks */,
+				8608A4AE3009704C007264D7 /* OnboardingView.swift in Frameworks */,
+				8608A4AF3009704C007264D7 /* MainTabView.swift in Frameworks */,
+				8608A4B03009704C007264D7 /* DashboardView.swift in Frameworks */,
+				8608A4B13009704C007264D7 /* BirdGroupsView.swift in Frameworks */,
+				8608A4B23009704C007264D7 /* ContainersView.swift in Frameworks */,
+				8608A4B33009704C007264D7 /* LoadRouteView.swift in Frameworks */,
+				8608A4B43009704C007264D7 /* TransportPlansView.swift in Frameworks */,
+				8608A4B53009704C007264D7 /* TasksCalendarView.swift in Frameworks */,
+				8608A4B63009704C007264D7 /* AlertsRecommendationsView.swift in Frameworks */,
+				8608A4B73009704C007264D7 /* RecordsNotesView.swift in Frameworks */,
+				8608A4B83009704C007264D7 /* ReportsView.swift in Frameworks */,
+				8608A4B93009704C007264D7 /* ExpensesHistoryView.swift in Frameworks */,
+				8608A4BA3009704C007264D7 /* SettingsNotificationsView.swift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -51,8 +141,31 @@
 		3AC4A1382FC87A73003F2BE2 /* FeatherMove */ = {
 			isa = PBXGroup;
 			children = (
-				3AC4A1392FC87A73003F2BE2 /* FeatherMoveApp.swift */,
-				3AC4A13B2FC87A73003F2BE2 /* ContentView.swift */,
+				42164D2A8DCF4EE48D919064 /* FeatherMoveApp.swift */,
+				D0FABA27F8BA477FA38E964C /* ContentView.swift */,
+				766982B5A34C4F37A0C82216 /* AppTheme.swift */,
+				18EA27192C3C4F45AF59D7BC /* Models.swift */,
+				2F29EED7ADE54D5093C66CE2 /* AppViewModel.swift */,
+				E3CEB59D88DB4A3ABF36A6B8 /* BirdGroupViewModel.swift */,
+				FCCB8BA71B234F3DADA00BEA /* TransportViewModel.swift */,
+				48594E4AE38C4CDBA4F72068 /* TaskAlertViewModel.swift */,
+				A6EE8E7E29554B7895F407A7 /* ExpenseViewModel.swift */,
+				8F434EAB55F64384BBD797AC /* LaunchView.swift */,
+				4E212279D0E240D6875DD36B /* OnboardingView.swift */,
+				CCE81F62C6F8448A8B61020D /* MainTabView.swift */,
+				B27A5E4F077B4E129B4B40B4 /* DashboardView.swift */,
+				74FFBE30215E45FB85ED6032 /* BirdGroupsView.swift */,
+				7452C19AD0F849C7A7EE493E /* ContainersView.swift */,
+				9EA3D0FB3E43446B8D1B19CC /* LoadRouteView.swift */,
+				B040F96045F04C35804B1E1C /* TransportPlansView.swift */,
+				E1524EC6A04C448FAC48022D /* TasksCalendarView.swift */,
+				79A21D3F25BF469EBA33131F /* AlertsRecommendationsView.swift */,
+				E32081F827754C51829BF195 /* RecordsNotesView.swift */,
+				F31FAF132E7A4754A4D034C1 /* ReportsView.swift */,
+				A0DFCD423E91428C80A6845D /* ExpensesHistoryView.swift */,
+				CC5D73E209784DB28DA0A0B2 /* SettingsNotificationsView.swift */,
+				3AC4A1482FC87A94003F2BE2 /* Info.plist */,
+				3AC4A1472FC87A8C003F2BE2 /* FeatherMove.entitlements */,
 				3AC4A13D2FC87A75003F2BE2 /* Assets.xcassets */,
 				3AC4A13F2FC87A75003F2BE2 /* Preview Content */,
 			);
@@ -137,8 +250,29 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3AC4A13C2FC87A73003F2BE2 /* ContentView.swift in Sources */,
-				3AC4A13A2FC87A73003F2BE2 /* FeatherMoveApp.swift in Sources */,
+				F365EEC12B91411FBA342704 /* FeatherMoveApp.swift in Sources */,
+				AFA48748776842249FC8E646 /* ContentView.swift in Sources */,
+				272F6EB6B8B941DFB2FFB28C /* AppTheme.swift in Sources */,
+				A606D53BE61142C98656B519 /* Models.swift in Sources */,
+				F90E26FA6B6441DFB9EFB2DF /* AppViewModel.swift in Sources */,
+				938A4819761246458CC690C4 /* BirdGroupViewModel.swift in Sources */,
+				3EAF4350BAAA4393B7D49D66 /* TransportViewModel.swift in Sources */,
+				26101477E57B476BA4F677DC /* TaskAlertViewModel.swift in Sources */,
+				06505BF3567D4F74938C3A9F /* ExpenseViewModel.swift in Sources */,
+				DE074C17F09540EFA552DBE0 /* LaunchView.swift in Sources */,
+				980A4BBFC45A4FA98C597F36 /* OnboardingView.swift in Sources */,
+				72D50137BD334B528284C87C /* MainTabView.swift in Sources */,
+				18CD7660933C4D5BA2F2C026 /* DashboardView.swift in Sources */,
+				69AB5B9001C24752A079370F /* BirdGroupsView.swift in Sources */,
+				40B3C252642744A98A1DD19C /* ContainersView.swift in Sources */,
+				9070468E36834732B804DBDC /* LoadRouteView.swift in Sources */,
+				A30BBAA03C004D4FAED5CE7A /* TransportPlansView.swift in Sources */,
+				73FABDA6ACDF4AB7983FAE7C /* TasksCalendarView.swift in Sources */,
+				359720275640466B964A0877 /* AlertsRecommendationsView.swift in Sources */,
+				E1040DBD0E0C480A9321B47F /* RecordsNotesView.swift in Sources */,
+				D0DCAD49CB3247BDA077A1BF /* ReportsView.swift in Sources */,
+				50CC683B881A43C2BCC7C31B /* ExpensesHistoryView.swift in Sources */,
+				FB9DC8F6E5D944D7B4A3C751 /* SettingsNotificationsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -264,11 +398,14 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FeatherMove/FeatherMove.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"FeatherMove/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FeatherMove/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Allow to use your camera in this application";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -281,9 +418,13 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.nastymovingfeather.FeatherMove;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -292,11 +433,14 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FeatherMove/FeatherMove.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"FeatherMove/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FeatherMove/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Allow to use your camera in this application";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -309,9 +453,13 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.nastymovingfeather.FeatherMove;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};

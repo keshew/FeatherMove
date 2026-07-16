@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /Users/anton/Desktop/FeatherMove -name \"*.swift\" | head -50 && echo \"---\" && ls /Users/anton/Desktop/FeatherMove/FeatherMove/)",
+      "Bash(python3)",
+      "Bash(python3 -c ' *)",
+      "Bash(xcodebuild -project FeatherMove.xcodeproj -scheme FeatherMove -destination 'platform=iOS Simulator,name=iPhone 15' build)",
+      "Bash(xcrun simctl *)",
+      "Bash(xcodebuild -project FeatherMove.xcodeproj -scheme FeatherMove -destination 'platform=iOS Simulator,id=83902AD9-4E58-484D-AB17-391FAC68741B' build)",
+      "Bash(xcodebuild -project /Users/anton/Desktop/FeatherMove/FeatherMove.xcodeproj -scheme FeatherMove -destination 'platform=iOS Simulator,id=83902AD9-4E58-484D-AB17-391FAC68741B' build)",
+      "Read(//Users/anton/Library/Developer/Xcode/DerivedData/FeatherMove-dxltaibmburkpyhdzqzftixzywnv/Build/Products/Debug-iphonesimulator/FeatherMove.app/**)",
+      "Read(//Users/anton/Library/Developer/Xcode/DerivedData/FeatherMove-dxltaibmburkpyhdzqzftixzywnv/Build/Products/**)",
+      "Bash(xcodebuild -project /Users/anton/Desktop/FeatherMove/FeatherMove.xcodeproj -scheme FeatherMove -destination 'platform=iOS Simulator,id=83902AD9-4E58-484D-AB17-391FAC68741B' -configuration Debug build CONFIGURATION_BUILD_DIR=/tmp/FeatherMoveBuild)",
+      "Bash(ls -la /Users/anton/Library/Developer/Xcode/DerivedData/FeatherMove-dxltaibmburkpyhdzqzftixzywnv/Build/Products/ && echo \"---\" && ls -la /Users/anton/Library/Developer/Xcode/DerivedData/ | grep FeatherMove)",
+      "Bash(sed -n '160,175p' /Users/anton/Desktop/FeatherMove/FeatherMove/ExpensesHistoryView.swift)",
+      "Bash(sed -n '355,375p' /Users/anton/Desktop/FeatherMove/FeatherMove/SettingsNotificationsView.swift)",
+      "Bash(sed -n '355,375p' /Users/anton/Desktop/FeatherMove/FeatherMove/BirdGroupsView.swift)",
+      "Bash(sed -n '285,305p' /Users/anton/Desktop/FeatherMove/FeatherMove/ContainersView.swift)",
+      "Bash(sed -n '160,175p' /Users/anton/Desktop/FeatherMove/FeatherMove/OnboardingView.swift)",
+      "Bash(sed -n '10,20p' /Users/anton/Desktop/FeatherMove/FeatherMove/RecordsNotesView.swift)",
+      "Bash(xcodebuild -project FeatherMove.xcodeproj -scheme FeatherMove -destination 'platform=iOS Simulator,name=iPhone 16' build)",
+      "Bash(xcodebuild -project FeatherMove.xcodeproj -scheme FeatherMove -destination 'platform=iOS Simulator,name=iPhone 12' build)"
+    ]
+  }
+}
